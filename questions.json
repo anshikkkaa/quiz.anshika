@@ -1,0 +1,83 @@
+{
+  "ai_ml": [
+    {
+      "question": "What does 'ML' stand for in AI?",
+      "options": ["Machine Learning", "Model Logic", "Main Language", "Memory Level"],
+      "answer": 0
+    },
+    {
+      "question": "Which of these is a popular library for Deep Learning in Python?",
+      "options": ["Pandas", "Matplotlib", "PyTorch", "Flask"],
+      "answer": 2
+    },
+    {
+      "question": "What is the primary goal of Unsupervised Learning?",
+      "options": ["To predict labels", "To find hidden patterns", "To minimize error", "To sort data"],
+      "answer": 1
+    },
+    {
+      "question": "Which algorithm is commonly used for classification?",
+      "options": ["Linear Regression", "K-Means", "Random Forest", "Apriori"],
+      "answer": 2
+    },
+    {
+      "question": "What is a Neural Network modeled after?",
+      "options": ["Computer circuits", "The human brain", "Social networks", "Tree structures"],
+      "answer": 1
+    }
+  ],
+  "programming": [
+    {
+      "question": "Which language is primarily used for Android App Development?",
+      "options": ["Swift", "Kotlin", "Python", "Ruby"],
+      "answer": 1
+    },
+    {
+      "question": "What does 'DOM' stand for in Web Development?",
+      "options": ["Data Object Model", "Document Object Model", "Digital Order Model", "Display Object Mode"],
+      "answer": 1
+    },
+    {
+      "question": "Which keyword is used to define a constant in JavaScript?",
+      "options": ["let", "var", "const", "fixed"],
+      "answer": 2
+    },
+    {
+      "question": "What is the time complexity of searching in a Hash Map (average case)?",
+      "options": ["O(n)", "O(log n)", "O(1)", "O(n^2)"],
+      "answer": 2
+    },
+    {
+      "question": "Which tag is used for the largest heading in HTML?",
+      "options": ["<h6>", "<head>", "<header>", "<h1>"],
+      "answer": 3
+    }
+  ],
+  "aptitude": [
+    {
+      "question": "If a train travels at 60 km/h, how far will it travel in 1.5 hours?",
+      "options": ["80 km", "90 km", "100 km", "120 km"],
+      "answer": 1
+    },
+    {
+      "question": "What comes next in the series: 2, 4, 8, 16, ...?",
+      "options": ["24", "30", "32", "64"],
+      "answer": 2
+    },
+    {
+      "question": "A fruit seller had some apples. He sells 40% apples and still has 420 apples. Originally, he had:",
+      "options": ["588 apples", "600 apples", "672 apples", "700 apples"],
+      "answer": 3
+    },
+    {
+      "question": "The average of first five multiples of 3 is:",
+      "options": ["3", "9", "12", "15"],
+      "answer": 1
+    },
+    {
+      "question": "Find the odd one out: 1, 8, 27, 36, 125.",
+      "options": ["8", "27", "36", "125"],
+      "answer": 2
+    }
+  ]
+}

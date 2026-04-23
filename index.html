@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Modern Quiz Platform</title>
+    <meta name="description" content="A modern, interactive quiz platform for AI/ML, Programming, and Aptitude.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <!-- Home Screen -->
+        <section id="home-screen" class="screen active">
+            <div class="hero-content">
+                <h1 class="glow-text">QuizMaster</h1>
+                <p class="subtitle">Test your knowledge across different domains with our interactive platform.</p>
+                <div class="category-selection">
+                    <h2>Select Category</h2>
+                    <div class="category-grid">
+                        <button class="category-card" data-category="ai_ml">
+                            <div class="category-icon">🤖</div>
+                            <span>AI / ML</span>
+                        </button>
+                        <button class="category-card" data-category="programming">
+                            <div class="category-icon">💻</div>
+                            <span>Programming</span>
+                        </button>
+                        <button class="category-card" data-category="aptitude">
+                            <div class="category-icon">🧠</div>
+                            <span>Aptitude</span>
+                        </button>
+                    </div>
+                </div>
+                <button id="start-btn" class="primary-btn disabled" disabled>Start Quiz</button>
+            </div>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="quiz-info">
+                    <span id="category-label">Category</span>
+                    <span id="question-counter">Question 1/5</span>
+                </div>
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+            </div>
+            <div class="quiz-card">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+                <div class="quiz-footer">
+                    <button id="next-btn" class="primary-btn" style="display: none;">Next Question</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen">
+            <div class="result-card">
+                <div class="result-icon-container">
+                    <div id="result-emoji" class="result-emoji">🎉</div>
+                </div>
+                <h2>Quiz Completed!</h2>
+                <div class="score-display">
+                    <span id="final-score">0</span><span class="total">/ 5</span>
+                </div>
+                <p id="feedback-text">Great job! You have a solid understanding.</p>
+                <div class="result-actions">
+                    <button id="retry-btn" class="primary-btn">Try Again</button>
+                    <button id="home-btn" class="secondary-btn">Go Home</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="creator-footer">
+        <p>Created by <span class="highlight">Anshika</span> – AIML Student</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
